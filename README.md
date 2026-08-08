@@ -1,15 +1,8 @@
-
-<!-- ========================================================= -->
-
-<!--                 DEVANG BAIS — GITHUB PROFILE README          -->
-
-<!-- ========================================================= -->
-
 <div align="center">
 
-👋 Hey, I'm Devang Bais
+👋 Hey, I'm <span style="color:#58A6FF;">Devang Bais</span>
 
-Full-Stack Web Developer • DSA Enthusiast • AI/ML Explorer
+💻 Full-Stack Web Developer • 🧠 DSA Enthusiast • 🤖 AI/ML Explorer
 
 <p>
   <a href="https://github.com/devang-bais">
@@ -20,193 +13,181 @@ Full-Stack Web Developer • DSA Enthusiast • AI/ML Explorer
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Building%20Web%20%26%20AI%20Projects&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications+%F0%9F%9A%80;Exploring+Generative+AI+%F0%9F%A4%96;Solving+DSA+Problems+%F0%9F%A7%A0;Always+Learning+%26+Building+%F0%9F%94%A5" alt="Typing SVG"/>
 
 </div>
 
-🚀 About Me
+👨‍💻 About Me
 
-I'm Devang Bais, a B.Tech student in Electronics and Communication Engineering at IIIT Bhopal, with a strong interest in web development, Data Structures & Algorithms, system design, and AI/ML.
+<table>
+<tr>
+<td width="60%" valign="top">
 
-I enjoy turning ideas into practical, scalable web applications and continuously improving my problem-solving skills through competitive programming.
+I'm Devang Bais, a B.Tech student in Electronics & Communication Engineering at IIIT Bhopal.
 
-const devang = {
-  education: "B.Tech ECE — IIIT Bhopal",
-  graduation: "May 2027",
-  cgpa: "8.0",
-  focus: [
-    "Full-Stack Web Development",
-    "Data Structures & Algorithms",
-    "System Design",
-    "Generative AI & AI/ML"
-  ],
-  languages: ["C", "C++", "Python", "JavaScript", "TypeScript"],
-  backend: ["Node.js", "Express.js"],
-  frontend: ["React.js", "Next.js", "TailwindCSS", "Redux Toolkit"],
-  databases: ["MongoDB", "MySQL"],
-  currentlyExploring: ["GenAI", "AI/ML", "Scalable Web Applications"]
-};
+I enjoy building full-stack web applications, solving Data Structures & Algorithms problems, and exploring Generative AI / AI-ML.
+
+🎓 IIIT Bhopal — B.Tech ECE
+
+📅 2023 – 2027
+
+📊 CGPA: 8.0
+
+📍 Bhopal, India
+
+🧠 350+ DSA problems solved on LeetCode
+
+⭐ 3★ CodeChef — Max Rating ~1753
+
+🚀 Interested in Web Development, AI & scalable systems
+
+</td>
+<td width="40%" align="center">
+
+⚡ Quick Stats
+
+<img src="https://img.shields.io/badge/350%2B-DSA%20Problems-58A6FF?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/3%E2%98%85-CodeChef-F0A500?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/8.0-CGPA-2EA043?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/2027-Graduation-A371F7?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
 
 🛠️ Tech Stack
 
-💻 Programming Languages
+👨‍💻 Languages
 
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&perline=10" />
+</div>
 
-🌐 Frontend Development
+🌐 Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux&perline=10" />
+</div>
 
-⚙️ Backend & Development Tools
+⚙️ Backend & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,kubernetes&perline=10" />
+</div>
 
 🗄️ Databases & AI/ML
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,tensorflow,pytorch,sklearn,pandas,numpy&perline=10" />
+</div>
 
-🔧 Other Tools
-
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WebContainers-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-</p>
+<div align="center">
+<br/>
+<img src="https://img.shields.io/badge/REST%20APIs-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebContainers-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</div>
 
 🚀 Featured Projects
 
-💻 CodeWeb — AI-Integrated Web IDE
+<table>
+<tr>
+<td width="33%" valign="top">
 
-A modern browser-based development environment combining code editing, AI assistance, file management, and in-browser execution.
+💻 CodeWeb
 
-Tech Stack: Next.js 15 • TypeScript • TailwindCSS • ShadCN UI • NextAuth • Monaco Editor • Ollama • WebContainers • MongoDB
+AI-Integrated Web IDE
 
-Highlights
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,mongodb&perline=4"/>
 
-Built a web-based IDE with real-time code editing, AI suggestions, and an in-browser terminal.
+⚡ Real-time code editing
 
-Integrated Google & GitHub OAuth using NextAuth for secure authentication.
+🤖 AI autocomplete with Ollama
 
-Created a custom file explorer for managing project files.
+🔐 Google/GitHub OAuth
 
-Added AI autocomplete to the Monaco Editor using Ollama local LLMs.
+📁 Custom file explorer
 
-Designed a responsive interface with light/dark mode using TailwindCSS and ShadCN UI.
+🖥️ In-browser terminal
 
-Focused on reliable code execution and debugging workflows through WebContainers.
+🚀 WebContainers execution
 
-🛒 ShopVerse — MERN Stack E-Commerce Website
+</td>
 
-A responsive full-stack e-commerce platform with authentication, product discovery, cart management, payments, and an admin dashboard.
+<td width="33%" valign="top">
 
-Tech Stack: MongoDB • Express.js • React.js • Node.js • Redux Toolkit • Stripe API • JWT • TailwindCSS
+🛒 ShopVerse
 
-Highlights
+MERN E-Commerce
 
-Developed a fully responsive e-commerce application with authentication, product search, cart, and secure checkout.
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
 
-Built REST APIs for products, users, orders, and other core application workflows.
+🔐 JWT authentication
 
-Integrated Stripe for payment processing.
+🛍️ Product search & cart
 
-Implemented JWT-based authentication with protected routes.
+💳 Stripe payments
 
-Developed an admin panel for managing products, orders, and users.
+👨‍💼 Admin dashboard
 
-Added real-time updates across key administrative workflows.
+📦 Order management
 
-🔗 LinkShrink — MERN URL Shortener
+🎨 Responsive UI
 
-A secure URL-shortening platform with authentication, link management, click tracking, and analytics.
+</td>
 
-Tech Stack: MongoDB • Express.js • React.js • Node.js • JWT • TailwindCSS
+<td width="33%" valign="top">
 
-Highlights
+🔗 LinkShrink
 
-Built a secure URL shortener with user authentication and link management.
+MERN URL Shortener
 
-Added real-time click tracking and an analytics dashboard for monitoring URL performance.
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
 
-Implemented API request validation and structured error handling.
+🔐 Secure authentication
 
-Designed a clean and responsive frontend using React and TailwindCSS.
+🔗 URL management
 
-🧠 Problem Solving & Competitive Programming
+📊 Click tracking
 
-I regularly practice Data Structures & Algorithms and competitive programming to strengthen algorithmic thinking, debugging, and problem-solving skills.
+📈 Analytics dashboard
 
-🏆 Achievements
+🛡️ API validation
 
-🟠 350+ LeetCode problems solved
+⚡ Error handling
 
-⭐ 3★ CodeChef, with a maximum rating of approximately 1753
+</td>
+</tr>
+</table>
 
-💡 Strong focus on DSA, algorithmic problem solving, and competitive programming
-
-📚 Areas I Practice
-
-Arrays Strings Linked Lists Stacks & Queues Trees Graphs Dynamic Programming Binary Search Greedy Recursion Backtracking Hashing Sorting
-
-🎓 Education
-
-Indian Institute of Information Technology, Bhopal
-
-B.Tech — Electronics and Communication EngineeringSeptember 2023 – May 2027 • CGPA: 8.0
-
-Relevant Coursework
-
-Data Structures & Algorithms
-
-Object-Oriented Programming
-
-Web Development
-
-System Design
-
-Database Management Systems
-
-Generative AI
-
-Artificial Intelligence & Machine Learning
-
-📈 GitHub Analytics
+🧠 Problem Solving
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=devang-bais&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-350%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%7C%20~1753-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+</div>
+
+<p align="center">
+<b>DSA</b> • Arrays • Strings • Trees • Graphs • DP • Greedy • Binary Search • Recursion • Backtracking
+</p>
+
+📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=devang-bais&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devang-bais&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
 
@@ -218,52 +199,34 @@ Artificial Intelligence & Machine Learning
 
 🌱 Currently Exploring
 
-🤖 Generative AI & AI-powered applications
+<div align="center">
 
-🧠 AI/ML concepts and practical implementations
+<img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/System%20Design-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scalable%20Web%20Apps-2EA043?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Advanced%20DSA-F0A500?style=for-the-badge"/>
 
-🏗️ System design and scalable web architectures
-
-⚡ Building better full-stack applications
-
-📚 Advanced Data Structures & Algorithms
+</div>
 
 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/devang-bais">
-  <img src="https://img.shields.io/badge/GitHub-devang--bais-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-devang--bais-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="mailto:baisdevang14@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<b>📧 baisdevang14@gmail.com</b>
+<img src="https://komarev.com/ghpvc/?username=devang-bais&label=Profile%20Views&color=58A6FF&style=for-the-badge"/>
+
+<br/><br/>
+
+💡 Learn • Build • Solve • Repeat
 
 </div>
-
-<div align="center">
-
-💡 "Learn. Build. Solve. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%"/>
-
-</div>
-<!--
-**devang-bais/devang-bais** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
