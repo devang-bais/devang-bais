@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=170&section=header&text=DEVANG%20BAIS&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,45:172554,100:2563eb&height=190&section=header&text=Devang%20Bais&fontSize=56&fontColor=ffffff&fontAlignY=48&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=780&height=55&lines=%3E+Devang+Bais+%3C;Full-Stack+Web+Developer+%F0%9F%92%BB;DSA+Enthusiast+%F0%9F%A7%A0;AI%2FML+%26+GenAI+Explorer+%F0%9F%A4%96;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Animated Devang Bais title"/>
-
-💻 Full-Stack Web Developer • 🧠 DSA Enthusiast • 🤖 AI/ML Explorer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=1600&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=760&height=55&lines=%3C+Devang+Bais+%2F%3E;Devang+Bais+%E2%9C%A8;Full-Stack+Web+Developer+%F0%9F%92%BB;DSA+Enthusiast+%F0%9F%A7%A0;AI%2FML+%26+GenAI+Explorer+%F0%9F%A4%96" alt="Animated Devang Bais"/>
 
 <p>
   <a href="https://github.com/devang-bais">
@@ -60,42 +58,42 @@ I enjoy building full-stack web applications, solving Data Structures & Algorith
 
 🛠️ Tech Stack
 
-👨‍💻 Languages
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&perline=10" />
-</div>
+
+💻 Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&perline=5" />
 
 🌐 Frontend
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux&perline=10" />
-</div>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux&perline=7" />
 
-⚙️ Backend & Tools
+⚙️ Backend & DevOps
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,kubernetes&perline=10" />
-</div>
+<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,kubernetes&perline=6" />
 
 🗄️ Databases & AI/ML
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,tensorflow,pytorch,sklearn,pandas,numpy&perline=10" />
-</div>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,tensorflow,pytorch,sklearn,pandas,numpy&perline=7" />
 
-<div align="center">
 <br/>
-<sub>✨ Hover over the badges/logos to see their labels; click them where linked to explore the technology.</sub>
-<br/><br/>
+
 <img src="https://img.shields.io/badge/REST%20APIs-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/WebContainers-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
+<br/><br/>
+
+<sub>✨ Tip: hover over an icon/badge to see its technology name. Click linked badges to explore.</sub>
+
 </div>
+---
 
 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
@@ -107,9 +105,13 @@ AI-Integrated Web IDE
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,mongodb&perline=4"/>
 
+A browser-based development environment focused on AI-assisted coding and in-browser execution.
+
+✨ Highlights
+
 ⚡ Real-time code editing
 
-🤖 AI autocomplete with Ollama
+🤖 Ollama AI autocomplete
 
 🔐 Google/GitHub OAuth
 
@@ -117,7 +119,7 @@ AI-Integrated Web IDE
 
 🖥️ In-browser terminal
 
-🚀 WebContainers execution
+🚀 WebContainers
 
 </td>
 
@@ -128,6 +130,10 @@ AI-Integrated Web IDE
 MERN E-Commerce
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
+
+Full-stack e-commerce platform with authentication, payments and admin management.
+
+✨ Highlights
 
 🔐 JWT authentication
 
@@ -151,6 +157,10 @@ MERN URL Shortener
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
 
+Secure URL shortener with link management and analytics.
+
+✨ Highlights
+
 🔐 Secure authentication
 
 🔗 URL management
@@ -166,6 +176,9 @@ MERN URL Shortener
 </td>
 </tr>
 </table>
+
+</div>
+---
 
 🧠 Problem Solving
 
