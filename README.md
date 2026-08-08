@@ -1,6 +1,8 @@
 <div align="center">
 
-👋 Hey, I'm <span style="color:#58A6FF;">Devang Bais</span>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=170&section=header&text=DEVANG%20BAIS&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=55" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=780&height=55&lines=%3E+Devang+Bais+%3C;Full-Stack+Web+Developer+%F0%9F%92%BB;DSA+Enthusiast+%F0%9F%A7%A0;AI%2FML+%26+GenAI+Explorer+%F0%9F%A4%96;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Animated Devang Bais title"/>
 
 💻 Full-Stack Web Developer • 🧠 DSA Enthusiast • 🤖 AI/ML Explorer
 
@@ -12,8 +14,6 @@
     <img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Modern+Web+Applications+%F0%9F%9A%80;Exploring+Generative+AI+%F0%9F%A4%96;Solving+DSA+Problems+%F0%9F%A7%A0;Always+Learning+%26+Building+%F0%9F%94%A5" alt="Typing SVG"/>
 
 </div>
 
@@ -86,6 +86,8 @@ I enjoy building full-stack web applications, solving Data Structures & Algorith
 
 <div align="center">
 <br/>
+<sub>✨ Hover over the badges/logos to see their labels; click them where linked to explore the technology.</sub>
+<br/><br/>
 <img src="https://img.shields.io/badge/REST%20APIs-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/WebContainers-111827?style=for-the-badge"/>
@@ -201,11 +203,25 @@ MERN URL Shortener
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=A371F7&center=true&vCenter=true&width=720&height=45&lines=Exploring+Generative+AI+%F0%9F%A4%96;Building+AI-Powered+Web+Apps+%F0%9F%9A%80;Learning+System+Design+%F0%9F%8F%97%EF%B8%8F;Sharpening+Advanced+DSA+%F0%9F%A7%A0" alt="Currently exploring animation"/>
+
+<br/>
+
+<a href="https://github.com/devang-bais">
 <img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=for-the-badge&logo=openai&logoColor=white"/>
+</a>
+<a href="https://github.com/devang-bais">
 <img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge"/>
+</a>
+<a href="https://github.com/devang-bais">
 <img src="https://img.shields.io/badge/System%20Design-2563EB?style=for-the-badge"/>
+</a>
+<a href="https://github.com/devang-bais">
 <img src="https://img.shields.io/badge/Scalable%20Web%20Apps-2EA043?style=for-the-badge"/>
+</a>
+<a href="https://github.com/devang-bais">
 <img src="https://img.shields.io/badge/Advanced%20DSA-F0A500?style=for-the-badge"/>
+</a>
 
 </div>
 
@@ -227,6 +243,6 @@ MERN URL Shortener
 
 <br/><br/>
 
-💡 Learn • Build • Solve • Repeat
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=Learn+%E2%80%A2+Build+%E2%80%A2+Solve+%E2%80%A2+Repeat+%F0%9F%94%A5;Thanks+for+visiting+my+profile+%F0%9F%91%8B" alt="Footer animation"/>
 
 </div>
