@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,45:172554,100:2563eb&height=190&section=header&text=Devang%20Bais&fontSize=56&fontColor=ffffff&fontAlignY=48&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:172554,75:4c1d95,100:0ea5e9&height=210&section=header&text=Devang%20Bais&fontSize=62&fontColor=ffffff&animation=twinkling&fontAlignY=48" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=1600&pause=700&color=58A6FF&center=true&vCenter=true&repeat=true&width=760&height=55&lines=%3C+Devang+Bais+%2F%3E;Devang+Bais+%E2%9C%A8;Full-Stack+Web+Developer+%F0%9F%92%BB;DSA+Enthusiast+%F0%9F%A7%A0;AI%2FML+%26+GenAI+Explorer+%F0%9F%A4%96" alt="Animated Devang Bais"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1700&pause=650&color=58A6FF&center=true&vCenter=true&repeat=true&width=850&height=55&lines=%3C+Devang+Bais+%2F%3E;AI%2FML+Engineer+%26+Web+Developer+%F0%9F%92%BB;Full-Stack+Builder+%F0%9F%9A%80;DSA+%26+Competitive+Programming+%F0%9F%A7%A0;Exploring+RAG+%E2%80%A2+Agentic+AI+%E2%80%A2+GenAI+%F0%9F%A4%96" alt="Devang Bais animated introduction"/>
 
 <p>
-  <a href="https://github.com/devang-bais">
-    <img src="https://img.shields.io/badge/GitHub-devang--bais-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:baisdevang14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<img src="https://img.shields.io/badge/AI%2FML-Explorer-8E75B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full--Stack-Developer-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA-300%2B%20Problems-F0A500?style=for-the-badge"/>
+</p>
+
+<p>
+<a href="https://github.com/devang-bais"><img src="https://img.shields.io/badge/GitHub-devang--bais-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:baisdevang14@gmail.com"><img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 </div>
@@ -19,81 +21,97 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
 
-I'm Devang Bais, a B.Tech student in Electronics & Communication Engineering at IIIT Bhopal.
+I'm Devang Bais, an AI/ML Engineer and Web Developer studying B.Tech in Electronics & Communication Engineering at IIIT Bhopal.
 
-I enjoy building full-stack web applications, solving Data Structures & Algorithms problems, and exploring Generative AI / AI-ML.
+I build efficient, scalable web applications and enjoy solving real-world problems with clean code, strong programming fundamentals, DSA, and AI/ML.
 
 🎓 IIIT Bhopal — B.Tech ECE
 
-📅 2023 – 2027
+📊 CGPA: 7.9
 
-📊 CGPA: 8.0
+💻 300+ LeetCode problems solved
 
-📍 Bhopal, India
+🏆 LeetCode: 1817
 
-🧠 350+ DSA problems solved on LeetCode
+⭐ CodeChef: 1753
 
-⭐ 3★ CodeChef — Max Rating ~1753
+🚀 Full-stack & AI-powered application development
 
-🚀 Interested in Web Development, AI & scalable systems
+🧠 Strong interest in DSA and problem solving
 
 </td>
-<td width="40%" align="center">
+<td width="42%" align="center">
 
 ⚡ Quick Stats
 
-<img src="https://img.shields.io/badge/350%2B-DSA%20Problems-58A6FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/300%2B-LeetCode%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/3%E2%98%85-CodeChef-F0A500?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/1817-LeetCode%20Rating-58A6FF?style=for-the-badge"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/8.0-CGPA-2EA043?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/1753-CodeChef%20Rating-F0A500?style=for-the-badge"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/2027-Graduation-A371F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/7.9-CGPA-A371F7?style=for-the-badge"/>
 
 </td>
 </tr>
 </table>
 
+🧠 What I'm Learning
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2100&pause=700&color=A371F7&center=true&vCenter=true&width=820&height=45&lines=Deep+Learning+%F0%9F%A7%A0;Retrieval-Augmented+Generation+%28RAG%29+%F0%9F%93%9A;Agentic+AI+%F0%9F%A4%96;Generative+AI+%E2%9C%A8;System+Design+%F0%9F%8F%97%EF%B8%8F" alt="Learning animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GenAI-8E75B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/System%20Design-2563EB?style=for-the-badge"/>
+
+</div>
+
 🛠️ Tech Stack
 
 <div align="center">
 
-💻 Languages
+💻 Programming
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts&perline=5" />
+<img src="https://skillicons.dev/icons?i=js,python,cpp,mysql&perline=4"/>
 
 🌐 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux&perline=7" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,redux&perline=7"/>
 
-⚙️ Backend & DevOps
+⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,git,github,docker,kubernetes&perline=6" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,django&perline=3"/>
 
-🗄️ Databases & AI/ML
+🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,tensorflow,pytorch,sklearn,pandas,numpy&perline=7" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=2"/>
+
+☁️ Cloud • DevOps • Tools
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,kubernetes,linux,git,github&perline=7"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/REST%20APIs-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebContainers-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS%20S3-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Model%20Monitoring-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-<br/><br/>
-
-<sub>✨ Tip: hover over an icon/badge to see its technology name. Click linked badges to explore.</sub>
+<br/><br/><sub>✨ Hover over the technology icons to reveal their names. Click linked badges to explore.</sub>
 
 </div>
----
 
 🚀 Featured Projects
-
-<div align="center">
 
 <table>
 <tr>
@@ -105,47 +123,43 @@ AI-Integrated Web IDE
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,mongodb&perline=4"/>
 
-A browser-based development environment focused on AI-assisted coding and in-browser execution.
-
-✨ Highlights
-
 ⚡ Real-time code editing
 
-🤖 Ollama AI autocomplete
+🤖 AI-assisted suggestions
 
-🔐 Google/GitHub OAuth
+🔐 Secure OAuth authentication
 
-📁 Custom file explorer
+📁 File management system
 
-🖥️ In-browser terminal
+🧠 AI autocomplete with local LLMs
 
-🚀 WebContainers
+🖥️ Monaco Editor
+
+Impact: 🚀 Development time -20%⚡ Coding efficiency +25%
 
 </td>
 
 <td width="33%" valign="top">
 
-🛒 ShopVerse
+🛍️ E-Commerce
 
-MERN E-Commerce
+Multi-Vendor Shopping Platform
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux&perline=4"/>
 
-Full-stack e-commerce platform with authentication, payments and admin management.
+🛒 Customer, vendor & admin workflows
 
-✨ Highlights
+🤖 AI-assisted product discovery
 
-🔐 JWT authentication
+🎯 Personalized shopping
 
-🛍️ Product search & cart
+📦 Product & order management
 
-💳 Stripe payments
-
-👨‍💼 Admin dashboard
-
-📦 Order management
+⚡ Redux Toolkit
 
 🎨 Responsive UI
+
+Impact: ⚡ Workflow efficiency +20%🎯 Discovery time -30%
 
 </td>
 
@@ -157,84 +171,96 @@ MERN URL Shortener
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
 
-Secure URL shortener with link management and analytics.
-
-✨ Highlights
-
 🔐 Secure authentication
 
-🔗 URL management
+🔗 Efficient link management
 
-📊 Click tracking
+📊 Real-time click tracking
 
 📈 Analytics dashboard
 
 🛡️ API validation
 
-⚡ Error handling
+⚙️ Error handling
+
+</td>
+</tr>
+</table>
+
+🏆 Achievements
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+🥇 Flipkart GRiD 6.0
+
+<img src="https://img.shields.io/badge/Qualified-Round%202-F0A500?style=for-the-badge"/>
+
+Qualified for Round 2 of Flipkart GRiD 6.0, a national-level engineering challenge by Flipkart.
+
+</td>
+<td align="center" width="50%">
+
+🇮🇳 Smart India Hackathon 2024
+
+<img src="https://img.shields.io/badge/Selected-SIH%202024-2563EB?style=for-the-badge"/>
+
+Selected with a Geolocation-Based Attendance System solution.
 
 </td>
 </tr>
 </table>
 
 </div>
----
 
-🧠 Problem Solving
+🧠 Competitive Programming
 
 <div align="center">
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-350%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<img src="https://img.shields.io/badge/LeetCode-1817-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/CodeChef-1753-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/300%2B-Problems%20Solved-58A6FF?style=for-the-badge"/>
 
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%7C%20~1753-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
+<br/><br/>
+
+DSA OOPS Problem Solving Debugging Algorithmic Thinking
 
 </div>
-
-<p align="center">
-<b>DSA</b> • Arrays • Strings • Trees • Graphs • DP • Greedy • Binary Search • Recursion • Backtracking
-</p>
 
 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=devang-bais&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=devang-bais&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devang-bais&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devang-bais&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165"/>
+<br/><br/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=devang-bais&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=devang-bais&theme=tokyonight&hide_border=true" width="72%"/>
 
 </div>
 
-🌱 Currently Exploring
+📜 Certifications
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=A371F7&center=true&vCenter=true&width=720&height=45&lines=Exploring+Generative+AI+%F0%9F%A4%96;Building+AI-Powered+Web+Apps+%F0%9F%9A%80;Learning+System+Design+%F0%9F%8F%97%EF%B8%8F;Sharpening+Advanced+DSA+%F0%9F%A7%A0" alt="Currently exploring animation"/>
+<img src="https://img.shields.io/badge/Deloitte-Technology%20Job%20Simulation-EA4335?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Oracle-OCI%202025%20GenAI%20Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 
-<br/>
+</div>
 
-<a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/Generative%20AI-8E75B2?style=for-the-badge&logo=openai&logoColor=white"/>
-</a>
-<a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge"/>
-</a>
-<a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/System%20Design-2563EB?style=for-the-badge"/>
-</a>
-<a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/Scalable%20Web%20Apps-2EA043?style=for-the-badge"/>
-</a>
-<a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/Advanced%20DSA-F0A500?style=for-the-badge"/>
-</a>
+Deloitte Technology Job Simulation — Practical coding and software-development tasks.
+
+Oracle Cloud Infrastructure 2025 Certified Generative AI Professional — Generative AI and Oracle Cloud Infrastructure.
+
+📈 Engineering Focus
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=1900&pause=700&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Build+%E2%86%92+Measure+%E2%86%92+Improve+%E2%86%92+Repeat+%F0%9F%9A%80;Clean+Code+%E2%80%A2+Scalable+Systems+%E2%80%A2+Real-World+Impact;Always+Learning.+Always+Building." alt="Engineering philosophy"/>
 
 </div>
 
@@ -256,6 +282,10 @@ Secure URL shortener with link management and analytics.
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=600&height=40&lines=Learn+%E2%80%A2+Build+%E2%80%A2+Solve+%E2%80%A2+Repeat+%F0%9F%94%A5;Thanks+for+visiting+my+profile+%F0%9F%91%8B" alt="Footer animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2200&pause=800&color=A371F7&center=true&vCenter=true&width=650&height=40&lines=%3E+Let's+build+something+amazing+together+%F0%9F%9A%80;Thanks+for+visiting+my+profile+%F0%9F%91%8B" alt="Closing animation"/>
 
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,45:2563eb,75:4c1d95,100:050816&height=110&section=footer" width="100%"/>
 </div>
