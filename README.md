@@ -107,7 +107,7 @@ I build efficient, scalable web applications and enjoy solving real-world proble
 <img src="https://img.shields.io/badge/Model%20Monitoring-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 
-<br/><br/><sub>✨ Hover over the technology icons to reveal their names. Click linked badges to explore.</sub>
+<br/><br/><sub>✨ Hover over the technology icons to reveal their names.</sub>
 
 </div>
 
@@ -199,7 +199,7 @@ MERN URL Shortener
 
 <img src="https://img.shields.io/badge/Qualified-Round%202-F0A500?style=for-the-badge"/>
 
-Qualified for Round 2 of Flipkart GRiD 6.0, a national-level engineering challenge by Flipkart.
+Qualified for Round 2 of Flipkart GRiD 6.0.
 
 </td>
 <td align="center" width="50%">
@@ -234,12 +234,23 @@ DSA OOPS Problem Solving Debugging Algorithmic Thinking
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=devang-bais&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devang-bais&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
+<a href="https://github.com/devang-bais">
+<img src="https://img.shields.io/badge/GitHub-@devang--bais-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/devang-bais?tab=repositories">
+<img src="https://img.shields.io/badge/Public%20Repositories-View-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/devang-bais?tab=followers">
+<img src="https://img.shields.io/badge/Followers-View-8E75B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=devang-bais&theme=tokyonight&hide_border=true" width="72%"/>
+<img src="https://komarev.com/ghpvc/?username=devang-bais&label=Profile%20Views&color=58A6FF&style=for-the-badge"/>
+
+<br/><br/>
+
+<sub>📌 GitHub's contribution calendar is displayed natively on the profile page below the README, so this section intentionally avoids third-party contribution widgets that can break because of GitHub API/rate-limit issues.</sub>
 
 </div>
 
@@ -275,10 +286,6 @@ Oracle Cloud Infrastructure 2025 Certified Generative AI Professional — Genera
 <a href="mailto:baisdevang14@gmail.com">
 <img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=devang-bais&label=Profile%20Views&color=58A6FF&style=for-the-badge"/>
 
 <br/><br/>
 
