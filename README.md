@@ -16,20 +16,35 @@
 <img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<!-- Replace these with your actual profile URLs -->
+
+<a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="YOUR_LEETCODE_URL">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="YOUR_CODECHEF_URL">
+<img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%7C%201753-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="YOUR_CODEFORCES_URL">
+<img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
 </div>
 
 <br/>
 
-<!-- ===================== ABOUT ===================== -->
+<!-- ===================== ABOUT ME ===================== -->
 
 ## 👋 Hello, I'm Devang Bais!
 
 <table>
 <tr>
+
 <td width="62%" valign="top">
 
 ### 🚀 About Me
@@ -39,9 +54,9 @@ I'm an engineering student at **IIIT Bhopal** passionate about building scalable
 I enjoy turning ideas into working products — from full-stack web applications to AI-powered development tools.
 
 - 🎓 **B.Tech — Electronics & Communication Engineering**
-- 🏫 **IIIT Bhopal**
+- 🏫 **Indian Institute of Information Technology, Bhopal**
 - 📊 **CGPA: 8.0**
-- 💻 **350+ DSA Problems**
+- 💻 **350+ DSA Problems Solved**
 - ⭐ **CodeChef: 3★ | Rating ~1753**
 - 🤖 Exploring **GenAI, RAG & Agentic AI**
 - 🌐 Building **Full-Stack Applications**
@@ -61,13 +76,14 @@ I enjoy turning ideas into working products — from full-stack web applications
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/8.0-CGPA-A371F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/1753-Rating-58A6FF?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/IIIT-Bhopal-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/8.0-CGPA-A371F7?style=for-the-badge"/>
 
 </td>
+
 </tr>
 </table>
 
@@ -127,8 +143,8 @@ Competitive Programming
 **Engineering**
 
 AWS  
-Git/GitHub  
 REST APIs  
+Git/GitHub  
 System Design
 
 </td>
@@ -146,7 +162,7 @@ System Design
 
 <div align="center">
 
-### 💻 Languages
+### 💻 Programming
 
 <img src="https://skillicons.dev/icons?i=python,cpp,js,mysql&perline=4"/>
 
@@ -172,7 +188,7 @@ System Design
 
 ---
 
-<!-- ===================== LEARNING ===================== -->
+<!-- ===================== CURRENTLY LEARNING ===================== -->
 
 ## 🔭 Currently Exploring
 
@@ -199,15 +215,13 @@ System Design
 <table>
 <tr>
 
-<td width="50%" valign="top">
-
-<h3 align="center">💻 CodeWeb</h3>
-
-<p align="center">
-<b>AI-Integrated Web IDE</b>
-</p>
+<td width="25%" valign="top">
 
 <div align="center">
+
+### 💻 CodeWeb
+
+**AI-Integrated Web IDE**
 
 <img src="https://skillicons.dev/icons?i=nextjs,js,tailwind,nodejs,mongodb&perline=5"/>
 
@@ -215,34 +229,32 @@ System Design
 
 <br/>
 
-- 🤖 AI-assisted coding features
-- 🖥️ Monaco-based code editor
+- 🤖 AI-assisted coding
+- 🖥️ Monaco Editor
 - 🔐 Secure authentication
 - 📁 File management
-- ⚡ Real-time development environment
-- 🧠 AI-powered autocomplete
+- ⚡ Real-time development
+- 🧠 AI autocomplete
 
 <br/>
 
 <div align="center">
 
 <a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 </td>
 
-<td width="50%" valign="top">
-
-<h3 align="center">🛍️ ShopVerse</h3>
-
-<p align="center">
-<b>E-Commerce Platform</b>
-</p>
+<td width="25%" valign="top">
 
 <div align="center">
+
+### 🛍️ ShopVerse
+
+**E-Commerce Platform**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,express,tailwind&perline=5"/>
 
@@ -250,38 +262,32 @@ System Design
 
 <br/>
 
-- 🛒 Complete shopping workflow
-- 💳 Checkout & payment integration
-- 📦 Product & order management
+- 🛒 Shopping workflow
+- 💳 Checkout & payments
+- 📦 Product management
 - 👨‍💼 Admin dashboard
 - 🔐 Authentication
-- 📊 Business-oriented sales workflow
+- 📊 Order management
 
 <br/>
 
 <div align="center">
 
 <a href="https://github.com/devang-bais">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 </td>
 
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🔗 LinkShrink</h3>
-
-<p align="center">
-<b>MERN URL Shortener</b>
-</p>
+<td width="25%" valign="top">
 
 <div align="center">
+
+### 🔗 LinkShrink
+
+**MERN URL Shortener**
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&perline=4"/>
 
@@ -296,19 +302,30 @@ System Design
 - 🛡️ API validation
 - ⚙️ Error handling
 
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🤖 AI Projects</h3>
-
-<p align="center">
-<b>Exploring GenAI & Agentic Systems</b>
-</p>
+<br/>
 
 <div align="center">
 
+<a href="https://github.com/devang-bais">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+
+<td width="25%" valign="top">
+
+<div align="center">
+
+### 🤖 AI Projects
+
+**GenAI & Agentic AI**
+
+<br/>
+
 <img src="https://img.shields.io/badge/LLMs-8E75B2?style=for-the-badge"/>
+
 <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
 
 </div>
@@ -316,11 +333,19 @@ System Design
 <br/>
 
 - 🧠 Generative AI
-- 📚 Retrieval-Augmented Generation
+- 📚 RAG
 - 🤖 Agentic AI
 - 🔎 Semantic Search
 - 🧩 LLM Applications
-- ⚡ AI-powered workflows
+- ⚡ AI workflows
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/EXPLORING-0EA5E9?style=for-the-badge"/>
+
+</div>
 
 </td>
 
@@ -340,11 +365,13 @@ System Design
 
 <td align="center" width="50%">
 
-### 🇮🇳 Smart India Hackathon
+### 🇮🇳 Smart India Hackathon 2024
 
 <img src="https://img.shields.io/badge/SIH-2024-2563EB?style=for-the-badge"/>
 
-Selected for **Smart India Hackathon 2024** with a Geolocation-Based Attendance System solution.
+<br/><br/>
+
+Selected with a **Geolocation-Based Attendance System** solution.
 
 </td>
 
@@ -353,6 +380,8 @@ Selected for **Smart India Hackathon 2024** with a Geolocation-Based Attendance 
 ### 🏆 Flipkart GRiD 6.0
 
 <img src="https://img.shields.io/badge/Flipkart-GRiD%206.0-F0A500?style=for-the-badge"/>
+
+<br/><br/>
 
 Qualified for **Round 2** of Flipkart GRiD 6.0.
 
@@ -364,6 +393,7 @@ Qualified for **Round 2** of Flipkart GRiD 6.0.
 <br/>
 
 <img src="https://img.shields.io/badge/350%2B-LeetCode%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+
 <img src="https://img.shields.io/badge/3%E2%98%85-CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 
 </div>
@@ -376,12 +406,16 @@ Qualified for **Round 2** of Flipkart GRiD 6.0.
 
 <div align="center">
 
-<a href="https://leetcode.com/">
+<a href="YOUR_LEETCODE_URL">
 <img src="https://img.shields.io/badge/LeetCode-350%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://www.codechef.com/">
+<a href="YOUR_CODECHEF_URL">
 <img src="https://img.shields.io/badge/CodeChef-3%E2%98%85%20%7C%201753-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="YOUR_CODEFORCES_URL">
+<img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -392,9 +426,9 @@ Qualified for **Round 2** of Flipkart GRiD 6.0.
 
 ---
 
-<!-- ===================== GITHUB ===================== -->
+<!-- ===================== GITHUB ANALYTICS ===================== -->
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -414,29 +448,17 @@ Qualified for **Round 2** of Flipkart GRiD 6.0.
 
 ---
 
-<!-- ===================== CONTRIBUTION ===================== -->
+<!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
 ## 🐍 Watch My Contributions Get Eaten
 
 <div align="center">
 
-<p>
 Watch my GitHub contributions turn into a snake! 🐍
-</p>
+
+<br/><br/>
 
 <img src="https://raw.githubusercontent.com/devang-bais/devang-bais/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devang-bais&bg_color=0D1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="95%"/>
 
 </div>
 
@@ -454,11 +476,39 @@ Watch my GitHub contributions turn into a snake! 🐍
 
 </div>
 
+<br/>
+
+<div align="center">
+
+**Deloitte Technology Job Simulation**
+
+Practical coding and software-development tasks.
+
+<br/>
+
+**Oracle Cloud Infrastructure 2025 Certified Generative AI Professional**
+
+Generative AI and Oracle Cloud Infrastructure.
+
+</div>
+
+---
+
+<!-- ===================== ENGINEERING FOCUS ===================== -->
+
+## 📈 Engineering Focus
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=1900&pause=700&color=58A6FF&center=true&vCenter=true&width=850&height=45&lines=Build+%E2%86%92+Measure+%E2%86%92+Improve+%E2%86%92+Repeat+%F0%9F%9A%80;Clean+Code+%E2%80%A2+Scalable+Systems+%E2%80%A2+Real-World+Impact;Always+Learning.+Always+Building." alt="Engineering Philosophy"/>
+
+</div>
+
 ---
 
 <!-- ===================== CONNECT ===================== -->
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -470,7 +520,7 @@ Watch my GitHub contributions turn into a snake! 🐍
 <img src="https://img.shields.io/badge/Email-baisdevang14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
